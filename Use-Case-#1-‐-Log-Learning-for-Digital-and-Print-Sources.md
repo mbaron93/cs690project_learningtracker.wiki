@@ -1,4 +1,4 @@
-**Functional Requirements **
+**Functional Requirements**
 
 FR #1 - A user selects a type of source (book, article) and specifies print or online. 
 
