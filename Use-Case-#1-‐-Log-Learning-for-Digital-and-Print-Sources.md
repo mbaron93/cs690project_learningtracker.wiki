@@ -14,5 +14,4 @@
 
 **Non-Functional Requirements**
 
-[NFR #1- Must be accessible from computer and cell phone, depending on what learning source user interacts with.]
-(https://github.com/mbaron93/cs690project_learningtracker/issues/16)
+[NFR #1- Must be accessible from computer and cell phone, depending on what learning source user interacts with.](https://github.com/mbaron93/cs690project_learningtracker/issues/16)
