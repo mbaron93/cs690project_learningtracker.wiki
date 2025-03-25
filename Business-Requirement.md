@@ -46,7 +46,7 @@ Use Case #3 ‐ Set Learning Goals
 
 **Non-Functional Requirements**
 
-[NFR #2 - Intuitive interface to access pre-existing pieces of information. Searchable with text or scrollable.](https://github.com/mbaron93/cs690project_learningtracker/issues/17)
+[NFR #2 - Intuitive interface to access pre-existing pieces of information.](https://github.com/mbaron93/cs690project_learningtracker/issues/18)
 
 ***
 Use Case #4 ‐ Report Learning Progress and Goals
