@@ -40,9 +40,6 @@ Use Case #3 ‐ Set Learning Goals
 [FR #10 - User inputs learning goals, including deadlines and timestamps.](https://github.com/mbaron93/cs690project_learningtracker/issues/10) 
 
 [FR #11 - Persistent data is saved about learning goals, including date of use.](https://github.com/mbaron93/cs690project_learningtracker/issues/11)
-Use Case #3 ‐ Set Learning Goals
-
-[FR #5 - The system stores data in a persistent way including a timestamp.](https://github.com/mbaron93/cs690project_learningtracker/issues/5)
 
 **Non-Functional Requirements**
 
