@@ -31,7 +31,7 @@ _Use Case #2 ‐ Update Learning Progress on Existing Source_
 
 [FR #8 - A user reinputs information on number of chapters read or percent of article read by changing the original value. The program verifies information fits constraints](https://github.com/mbaron93/cs690project_learningtracker/issues/8)
 
-[NFR #5 - Program does not crash or save incorrect user input data] (https://github.com/mbaron93/cs690project_learningtracker/issues/21)
+[NFR #5 - Program does not crash or save incorrect user input data](https://github.com/mbaron93/cs690project_learningtracker/issues/21)
 
 ***
 
