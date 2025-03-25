@@ -1,7 +1,8 @@
 **BR1:** We need a software that will appeal to and be used by those who prioritize learning for self-betterment, holding the largest use share among learning tracking apps. It should track and summarize their learning through print and electronic sources, allow them to set learning goals and priorities and provide feedback to aid in reaching those goals. 
 
 ***
-Use Case #1 ‐ Log Learning for Digital and Print Sources
+
+_Use Case #1 ‐ Log Learning for Digital and Print Sources_
 
 [FR #1 - A user selects a type of source (book, article) and specifies print or online.](https://github.com/mbaron93/cs690project_learningtracker/issues/1)
 
@@ -19,7 +20,8 @@ Use Case #1 ‐ Log Learning for Digital and Print Sources
 [NFR #1- Must be accessible from computer and cell phone, depending on what learning source user interacts with.](https://github.com/mbaron93/cs690project_learningtracker/issues/16)
 
 ***
-Use Case #2 ‐ Update Learning Progress on Existing Source
+
+_Use Case #2 ‐ Update Learning Progress on Existing Source_
 
 **Functional Requirements**
 
@@ -33,7 +35,7 @@ Use Case #2 ‐ Update Learning Progress on Existing Source
 
 ***
 
-Use Case #3 ‐ Set Learning Goals
+_Use Case #3 ‐ Set Learning Goals_
 
 **Functional Requirements**
 
@@ -48,7 +50,8 @@ Use Case #3 ‐ Set Learning Goals
 [NFR #2 - Intuitive interface to access pre-existing pieces of information.](https://github.com/mbaron93/cs690project_learningtracker/issues/18)
 
 ***
-Use Case #4 ‐ Report Learning Progress and Goals
+
+_Use Case #4 ‐ Report Learning Progress and Goals_
 
 **Functional Requirements**
 
