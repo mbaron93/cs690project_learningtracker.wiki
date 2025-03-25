@@ -1,1 +1,1 @@
-BR1: We need a software that will appeal to and be used by those who prioritize learning for self-betterment. It should track and summarize their learning through print and electronic sources, and allow them to set learning goals and priorities. 
+BR1: We need a software that will appeal to and be used by those who prioritize learning for self-betterment. It should track and summarize their learning through print and electronic sources, allow them to set learning goals and priorities and provide feedback to aid in reaching those goals. 
