@@ -69,3 +69,11 @@ We need a software that will appeal to and be used by those who prioritize learn
 [NFR #3 - The summary page has distinct options that are easy for the user to navigate.](https://github.com/mbaron93/cs690project_learningtracker/issues/19)
 
 [NFR #4 - The summary page aesthetically demonstrates key learning statistics in a way the user can easily see and understand.](https://github.com/mbaron93/cs690project_learningtracker/issues/20)
+
+***
+
+# _Constraints_ 
+
+Constraint #1: Uses dotnet version 8
+
+Constraint #2: Produce a console project as the user interface.
