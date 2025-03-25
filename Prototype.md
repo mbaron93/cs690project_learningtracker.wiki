@@ -4,9 +4,17 @@ Login
 ***
 
 Home
+***
 ![image](https://github.com/user-attachments/assets/77a708a6-4c58-44cd-bbc2-302dc457ea16)
 ***
 
 Use Case #1:Log New Info
+***
 ![image](https://github.com/user-attachments/assets/f2d10ff9-e4ca-4e22-be52-3591a432c87d)
+***
+
+Use Case #2: Update Existing Info
+***
+![image](https://github.com/user-attachments/assets/2c96acfc-a094-434f-9346-258e7750e9be)
+***
 
