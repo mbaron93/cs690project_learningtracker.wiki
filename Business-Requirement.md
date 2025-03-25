@@ -5,7 +5,7 @@ Use Case #1 ‐ Log Learning for Digital and Print Sources
 
 [FR #1 - A user selects a type of source (book, article) and specifies print or online.](https://github.com/mbaron93/cs690project_learningtracker/issues/1)
 
-[FR #2 - A user enters identifying information like a title, author or webpage URL, depending on the source.](https://github.com/mbaron93/cs690project_learningtracker/issues/2)
+[FR #2 - A user enters identifying information like a title, author or webpage URL, depending on the source. The program verifies information is of appropraite type](https://github.com/mbaron93/cs690project_learningtracker/issues/2)
 
 [FR #3 - A user adds notes to summarize their takeaways from the piece of information](https://github.com/mbaron93/cs690project_learningtracker/issues/3)
 
@@ -27,7 +27,9 @@ Use Case #2 ‐ Update Learning Progress on Existing Source
 
 [FR #7 - A user edits a pre-existing source from a list](https://github.com/mbaron93/cs690project_learningtracker/issues/7)
 
-[FR #8 - A user reinputs information on number of chapters read or percent of article read by changing the original value.](https://github.com/mbaron93/cs690project_learningtracker/issues/8)
+[FR #8 - A user reinputs information on number of chapters read or percent of article read by changing the original value. The program verifies information fits constraints](https://github.com/mbaron93/cs690project_learningtracker/issues/8)
+
+[NFR #5 - Program does not crash or save incorrect user input data] (https://github.com/mbaron93/cs690project_learningtracker/issues/21)
 
 ***
 
@@ -60,6 +62,6 @@ Use Case #4 ‐ Report Learning Progress and Goals
 
 **Non-Functional Requirements**
 
-[NFR #3 - The summary page has distinct options that are easy for the user to navigate.](https://github.com/mbaron93/cs690project_learningtracker/issues/18)
+[NFR #3 - The summary page has distinct options that are easy for the user to navigate.](https://github.com/mbaron93/cs690project_learningtracker/issues/19)
 
-[NFR #4 - The summary page aesthetically demonstrates key learning statistics in a way the user can easily see.](https://github.com/mbaron93/cs690project_learningtracker/issues/19)
+[NFR #4 - The summary page aesthetically demonstrates key learning statistics in a way the user can easily see and understand.](https://github.com/mbaron93/cs690project_learningtracker/issues/20)
