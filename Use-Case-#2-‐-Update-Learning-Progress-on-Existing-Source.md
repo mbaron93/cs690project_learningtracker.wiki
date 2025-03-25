@@ -2,7 +2,7 @@
 
 [FR #6 - A user selects an option to update a pre-existing source](https://github.com/mbaron93/cs690project_learningtracker/issues/6)
 
-[FR #7 - A user selects a pre-existing source from a list](https://github.com/mbaron93/cs690project_learningtracker/issues/7)
+[FR #7 - A user edits a pre-existing source from a list](https://github.com/mbaron93/cs690project_learningtracker/issues/7)
 
 [FR #8 - A user reinputs information on number of chapters read or percent of article read by changing the original value.](https://github.com/mbaron93/cs690project_learningtracker/issues/8)
 
