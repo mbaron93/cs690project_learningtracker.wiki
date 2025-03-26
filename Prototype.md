@@ -18,7 +18,7 @@ Use Case #2: Update Existing Info
 ![image](https://github.com/user-attachments/assets/2c96acfc-a094-434f-9346-258e7750e9be)
 
 ***
-Use Case #4: Set a goal
+Use Case #3: Set a goal
 ***
 ![image](https://github.com/user-attachments/assets/700ff3a7-6ee9-4db4-be11-28120e9f9234)
 
