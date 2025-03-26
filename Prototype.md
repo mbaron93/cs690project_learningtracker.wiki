@@ -16,5 +16,15 @@ Use Case #1:Log New Info
 Use Case #2: Update Existing Info
 ***
 ![image](https://github.com/user-attachments/assets/2c96acfc-a094-434f-9346-258e7750e9be)
+
 ***
+Use Case #4: Set a goal
+***
+![image](https://github.com/user-attachments/assets/700ff3a7-6ee9-4db4-be11-28120e9f9234)
+
+***
+Use Case #4: Report Learning Progress and Goals
+***
+![image](https://github.com/user-attachments/assets/a3116501-7d83-4d2d-9650-00f2b660c132)
+
 
