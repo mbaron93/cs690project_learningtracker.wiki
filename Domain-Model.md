@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/7deb6825-2dce-4d1a-b70c-f6ef325b0390)
 ***
-The Domain model above demonstrates the organization of data. 
+The Domain Model above demonstrates how data on both texts read and goal setting are kept. 
 
 The Source class is the key underpinning of the assignment. It represents the sources of information people are reading and intaking. The source class includes a timestamp for its time started and an amount of the book is read to meet the use case requirements of tracking and logging learning. it also includes basic title and author information, and gives space for someone to indicate any notes they wanted to save. 
 
