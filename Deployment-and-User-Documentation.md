@@ -15,6 +15,7 @@ This document is for running and maintaining the application.
 
 # User Documentation 
 On run, the following menu option is given to you: 
+***
 ![image](https://github.com/user-attachments/assets/0d8df098-61e6-48ea-97b2-db3e6c9edd52)
 
 ## Add a new source
@@ -37,13 +38,13 @@ If you chose article, you will be prompted to put in a percentage value between 
 ![image](https://github.com/user-attachments/assets/b270738a-3c5c-4af3-b313-332c135715d3)
 ***
 
-##Edit a Page
+## Edit a Page
 In 1.0, a list of all available titles is printed that can be selected from. Additional functionality to edit these will be demonstrated in V2.0.0
 ***
 ![image](https://github.com/user-attachments/assets/2af786ce-ffde-4562-a662-ea4254ec77cd)
 ***
 
-##Set a Goal
+## Set a Goal
 This is currently not implemented in V1.0.0 and just demonstrates goal pages. Adding goals will be part of V2.0.0's functionality. 
 
 ## View Learning Data
