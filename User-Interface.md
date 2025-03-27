@@ -20,7 +20,7 @@
 * Choose to edit notes 
   * Type in new notes 
 * Choose to update amount complete
-  *Add in amount complete 
+  * Add in amount complete 
 
 ## Set a Goal - selected option
 * Type in goal
