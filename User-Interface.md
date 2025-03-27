@@ -18,16 +18,16 @@
 ## Edit a page - selected option
 * Select from existing options
 * Choose to edit notes 
-** Type in new notes 
+  * Type in new notes 
 * Choose to update amount complete
-**Add in amount complete 
+  *Add in amount complete 
 
 ## Set a Goal - selected option
 * Type in goal
 * Select completed or incomplete from options
 * Type in date, time of upcoming goal
 
-##View Learning Progress - select from options below
+## View Learning Progress - select from options below
 * View existing goals
 * View goal progress report
 * View reading progress report
