@@ -6,7 +6,7 @@ This chronicles the design of the app named Second Brain. It is in response to t
 
 Morning: Oliver sits at his desk with a cup of tea and a pile of books he’s borrowed from the library. He opens one and thinks, “This looks familiar—did I already read this last year?” He flips through the pages, but it doesn’t jog his memory.
 
-Late Morning:## While scrolling through an article online, Oliver finds a fascinating topic he wants to explore further. He bookmarks the page but realizes his bookmark folder is a mess of unrelated links. “I should have a way to organize all the things I want to learn,” he mutters.
+Late Morning: While scrolling through an article online, Oliver finds a fascinating topic he wants to explore further. He bookmarks the page but realizes his bookmark folder is a mess of unrelated links. “I should have a way to organize all the things I want to learn,” he mutters.
 
 Lunch: At lunch, Oliver chats with his friend Emma, who talks about her reading challenge for the year. “I’ve read 25 books so far,” she says. Oliver is impressed but realizes he has no idea how many books he’s finished this year or how much time he’s spent on them.
 
