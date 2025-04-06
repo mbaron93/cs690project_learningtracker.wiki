@@ -16,7 +16,7 @@
 * Type in chapters/amount completed
 
 ## Edit a page - selected option
-* Select from existing options
+* Select from existing options to remove or edit a source
 * Choose to edit notes 
   * Type in new notes 
 * Choose to update amount complete
