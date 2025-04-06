@@ -1,7 +1,7 @@
 # A demonstration of Spectre API's Console Based UI Interface #
 
 
-## Home Page ## - Gives option to select from User Interface options listed below 
+## Home Page - Gives option to select from User Interface options listed below 
 * Add a source
 * Edit a source
 * Set a goal
