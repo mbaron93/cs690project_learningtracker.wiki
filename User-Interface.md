@@ -21,9 +21,10 @@
   * Type in new notes 
 * Choose to update amount complete
   * Add in amount complete 
+*Choose to remove goal will remove a goal
 
 ## Set a Goal - selected option
-* Type in goal
+* Select goal from selection list
 * Select completed or incomplete from options
 * Type in date, time of upcoming goal
 
