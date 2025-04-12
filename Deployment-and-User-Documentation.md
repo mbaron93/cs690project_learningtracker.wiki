@@ -58,10 +58,10 @@ It also gives an you an opportunity to update your progress. If you choose to do
 ![image](https://github.com/user-attachments/assets/9529595d-5610-4698-974c-465f5ea2b1a9)
 ***
 
-## Set a Goal
-Upon selecting the Set a Goal option, the user has the option to add a new goal or edit an existing goal. 
+## Set or edit a Goal
+Upon selecting the Set a Goal option, the user has the option to add a new goal, edit an existing goal, or change your overall amount of goals
 ***
-![image](https://github.com/user-attachments/assets/98fded7d-78f6-49c3-8f2c-545fd1833ce3)
+![image](https://github.com/user-attachments/assets/29e0955c-de3e-4713-93f7-49ad85cc1273)
 ***
 When new goal is selected, the user is first prompted to type in text that represents their goal
 ***
@@ -87,6 +87,11 @@ If the user chooses to edit the goal date, the user is prompted to re-enter the 
 ***
 ![image](https://github.com/user-attachments/assets/12ef98fe-42ae-4da4-8fc5-d201e90126a4)
 ***
+In the program, the overall number of sources of information read can be compared to an overall goal. The default overall goal is 100 sources. You can change this value by selecting the third option in the edit a goal method. The program will not change your goal is 0 is inputted, and will reprompt the user if a negative number is put in. 
+***
+![image](https://github.com/user-attachments/assets/d2013584-37b4-49e1-b892-ff72d2e082d4)
+***
+
 
 ## View Learning Data
 When learning data is selected, a summary of information read, an overall sources to read goal, and a percentage of learning goals hit is demonstrated. The option to receive three more reports about 1.) All Sources Completed, 2.) All goals selected and 3.) Goal Progress is given. 
