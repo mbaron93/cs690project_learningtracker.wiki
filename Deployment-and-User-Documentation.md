@@ -63,6 +63,7 @@ Upon selecting the Set a Goal option, the user has the option to add a new goal,
 <br>
 ![image](https://github.com/user-attachments/assets/29e0955c-de3e-4713-93f7-49ad85cc1273)
 <br>
+***
 When new goal is selected, the user is first prompted to type in text that represents their goal
 <br>
 ![image](https://github.com/user-attachments/assets/862b8a76-49ee-4b44-af26-b92dfc38ebea)
@@ -71,6 +72,7 @@ The user is then prompted to type in the month and date of the goal. This assume
 <br>
 ![image](https://github.com/user-attachments/assets/5c5d63bd-7bb0-41ad-9013-decc81d3eacb)
 <br>
+***
 The user is returned to the home page after creating their goal. If they would like to edit an existing goal, they can select edit existing goal from the same Set a Goal Menu
 <br>
 ![image](https://github.com/user-attachments/assets/d2193cd4-9b7b-4e55-acb2-28b52209f9dd)
@@ -87,6 +89,7 @@ If the user chooses to edit the goal date, the user is prompted to re-enter the 
 <br>
 ![image](https://github.com/user-attachments/assets/12ef98fe-42ae-4da4-8fc5-d201e90126a4)
 <br>
+***
 In the program, the overall number of sources of information read can be compared to an overall goal. The default overall goal is 100 sources. You can change this value by selecting the third option in the edit a goal method. The program will not change your goal is 0 is inputted, and will reprompt the user if a negative number is put in. 
 <br>
 ![image](https://github.com/user-attachments/assets/d2013584-37b4-49e1-b892-ff72d2e082d4)
@@ -98,14 +101,17 @@ When learning data is selected, a summary of information read, an overall source
 <br>
 ![image](https://github.com/user-attachments/assets/298d7ffd-b327-4074-bdbf-ad3bc8d616b9)
 <br>
+***
 If view all sources completed is selected, a table summarizing all sources completed is given and the user is returned to the main menu. 
 <br>
 ![image](https://github.com/user-attachments/assets/f2b7eb7d-c281-4bfb-96e1-66107729b503)
 <br>
+***
 If view all goals is selected, a table summarizing all goals, their completion status, and their original intended goal date are printed. 
 <br>
 ![image](https://github.com/user-attachments/assets/4aabbd14-2f5c-4c3b-b833-96cd64934b74)
 <br>
+***
 If view goal progress is selected, the program reminds you of how many of your learning goals you have reached, and prints out incomplete ones with the earliest due dates to remind you that you can complete them. 
 <br>
 ![image](https://github.com/user-attachments/assets/277815f0-c540-4113-aa46-78b09626627d)
