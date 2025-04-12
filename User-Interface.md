@@ -9,7 +9,7 @@
 * Exit
 
 ## Add a source - selected option
-* Select Book or Article to add
+* Select whether adding Book or Article
 * Type in title
 * Type in author
 * Type in notes 
@@ -24,9 +24,13 @@
 *Choose to remove goal will remove a goal
 
 ## Set a Goal - selected option
-* Select goal from selection list
-* Select completed or incomplete from options
-* Type in date, time of upcoming goal
+* Select to add a new goal
+   * Make a note of what the goal is
+   * Type in date of upcoming goal
+* Select edit an existing goal
+   * Select completed or incomplete from options
+   * Type in date of upcoming goal
+*Edit the overall number of sources as a goal. 
 
 ## View Learning Progress - select from options below
 * View existing goals
