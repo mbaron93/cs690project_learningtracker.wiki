@@ -14,4 +14,6 @@ Afternoon: After finishing a chapter in his book, Oliver decides to check his pr
 
 Evening: At the end of the day, Oliver reflects on how much he loves learning through books and articles. “If I had a way to track what I’ve read, organize my ideas, and set learning goals, I’d feel more accomplished,” he thinks as he turns off the light.
 ***
-This is currently v1.0.0 - several priority functions including basic UI, selecting from the home screen, persistent data and creating logged sources has been created. The basic domain has been refactored to make it modular. Editing existing pieces sources, adding goals and reporting on goals will be implemented in v 2.0.0 (April 2025). 
+V1.0.0- several priority functions including basic UI, selecting from the home screen, persistent data and creating logged sources has been created. The basic domain has been refactored to make it modular. 
+
+V2.0.0 Editing existing pieces sources, adding goals and reporting on goals was implemented. Additional unit testing on Goal Management and reporting was also included. User input validation was added to help handle problems and prevent the app from crashing. 
