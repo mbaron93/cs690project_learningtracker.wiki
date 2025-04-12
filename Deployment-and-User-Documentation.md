@@ -29,7 +29,7 @@ In both cases, the user can type in an author and a title name. The user also ca
 ![image](https://github.com/user-attachments/assets/fb828f57-e337-49d4-b557-7d62e17193ea)
 ![image](https://github.com/user-attachments/assets/9084a3ba-9904-4976-b630-f33b17fe2af6)
 <br>
-If the user chooses Book, they will be prompted to enter in total chapters followed by how many chapters have been completed. Inputting an amount under zero or greater than the number of chapters will reprompt you. 
+If the user chooses Book, they will be prompted to enter in total chapters followed by how many chapters have been completed. Inputting an amount under zero or greater than the number of chapters will reprompt the user. 
 <br>
 ![image](https://github.com/user-attachments/assets/f7bf22ee-0db3-4fb7-8857-d148b42dacd6)
 <br>
