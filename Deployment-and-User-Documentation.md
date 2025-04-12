@@ -38,7 +38,7 @@ If you chose article, you will be prompted to put in a percentage value between 
 ![image](https://github.com/user-attachments/assets/b270738a-3c5c-4af3-b313-332c135715d3)
 ***
 
-## Edit a Page
+## Edit a Source
 The program allows you to edit an existing source or head back to home
 ***
 ![image](https://github.com/user-attachments/assets/934d3696-38c0-48b9-ae73-003face868ff)
