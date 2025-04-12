@@ -83,7 +83,7 @@ The user is prompted to mark completed, change goal date or exit without making 
 ***
 ![image](https://github.com/user-attachments/assets/e8006b24-b217-45de-986e-37f43ef0e89d)
 ***
-If the user chooses to edit the goal date, the user is prompted to re-enter the date by which they would like to complete this. Again, it saves teh next instance of this date. It returns the user to the home screen. 
+If the user chooses to edit the goal date, the user is prompted to re-enter the date by which they would like to complete this. Again, it saves the next instance of this date. It returns the user to the home screen. 
 ***
 ![image](https://github.com/user-attachments/assets/12ef98fe-42ae-4da4-8fc5-d201e90126a4)
 ***
