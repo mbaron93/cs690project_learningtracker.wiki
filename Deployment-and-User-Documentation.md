@@ -39,9 +39,23 @@ If you chose article, you will be prompted to put in a percentage value between 
 ***
 
 ## Edit a Page
-In 1.0, a list of all available titles is printed that can be selected from. Additional functionality to edit these will be demonstrated in V2.0.0
+The program allows you to edit an existing source or head back to home
 ***
-![image](https://github.com/user-attachments/assets/2af786ce-ffde-4562-a662-ea4254ec77cd)
+![image](https://github.com/user-attachments/assets/934d3696-38c0-48b9-ae73-003face868ff)
+***
+Upon selecting an existing source, you can choose to edit the source or remove it from the list 
+***
+![image](https://github.com/user-attachments/assets/d7fde1b0-4298-4d80-86b7-cd1bca9ac58b)
+***
+If you edit the source, you can choose to update your note and provide a new description to the source's note
+***
+![image](https://github.com/user-attachments/assets/79f6c84e-93fd-4269-a44e-143ab3602645)
+![image](https://github.com/user-attachments/assets/ca179c43-ba91-4369-b8da-d75647c4e1d0)
+***
+It also gives an you an opportunity to update your progress. If you choose to do so, you can input a new percentage between 0 and 100 if representing the percent of the article or book completed
+***
+![image](https://github.com/user-attachments/assets/6350190c-b687-4c35-8909-3f066019c298)
+![image](https://github.com/user-attachments/assets/9529595d-5610-4698-974c-465f5ea2b1a9)
 ***
 
 ## Set a Goal
