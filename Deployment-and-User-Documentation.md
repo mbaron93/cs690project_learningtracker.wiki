@@ -14,7 +14,7 @@ This document is for running and maintaining the application.
 ***
 
 # User Documentation 
-On run, the following menu option is given to you: 
+On run, the following menu option is given to you. The goal of the app is to allow the user to upload and edit sources of information (books, or online articles) they consume, to set reading and learning goals, and to receive reports on their progress. The menu provides the four main options of adding an information source, editing an information source, setting a goal or viewing a learning report. 
 ***
 ![image](https://github.com/user-attachments/assets/0d8df098-61e6-48ea-97b2-db3e6c9edd52)
 
