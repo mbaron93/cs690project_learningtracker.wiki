@@ -14,52 +14,52 @@ This document is for running and maintaining the application.
 ***
 
 # User Documentation 
-On run, the following menu option is given to you. The goal of the app is to allow the user to upload and edit sources of information (books, or online articles) they consume, to set reading and learning goals, and to receive reports on their progress. The menu provides the four main options of adding an information source, editing an information source, setting a goal or viewing a learning report. 
+On run, the following menu option is given to the user. The goal of the app is to allow the user to upload and edit sources of information (books, or online articles) they consume, to set reading and learning goals, and to receive reports on their progress. The menu provides the four main options of adding an information source, editing an information source, setting a goal or viewing a learning report. 
 <br>
 ![image](https://github.com/user-attachments/assets/0d8df098-61e6-48ea-97b2-db3e6c9edd52)
 
 ## Add a new source
-The program allows you to select from a Book or Article. 
+The program allows the user to select from a Book or Article. 
 <br>
 ![image](https://github.com/user-attachments/assets/df2faed2-3717-492e-b183-877ecf5aee53)
 <br>
-In both cases, you can type in an author and a title name. You also can add notes to the file that will be persistently saved. 
+In both cases, the user can type in an author and a title name. The user also can add notes to the file that will be persistently saved. 
 <br>
 ![image](https://github.com/user-attachments/assets/350d3e16-add1-4673-9177-24bbf6a8907f)
 ![image](https://github.com/user-attachments/assets/fb828f57-e337-49d4-b557-7d62e17193ea)
 ![image](https://github.com/user-attachments/assets/9084a3ba-9904-4976-b630-f33b17fe2af6)
 <br>
-If you chose Book, you will be prompted to enter in total chapters followed by how many chapters you have found. Inputting an amount under zero or greater than the number of chapters will reprompt you. 
+If the user chooses Book, they will be prompted to enter in total chapters followed by how many chapters have been completed. Inputting an amount under zero or greater than the number of chapters will reprompt you. 
 <br>
 ![image](https://github.com/user-attachments/assets/f7bf22ee-0db3-4fb7-8857-d148b42dacd6)
 <br>
-If you chose article, you will be prompted to put in a percentage value between 0 and 100. 
+If the user chose article, they will be prompted to put in a percentage value between 0 and 100. 
 <br>
 ![image](https://github.com/user-attachments/assets/b270738a-3c5c-4af3-b313-332c135715d3)
 ***
 
 ## Edit a Source
-The program allows you to edit an existing source or head back to home
+The program allows the user to edit an existing source or head back to home
 <br>
 ![image](https://github.com/user-attachments/assets/934d3696-38c0-48b9-ae73-003face868ff)
 <br>
-Upon selecting an existing source, you can choose to edit the source or remove it from the list 
+Upon selecting an existing source, the user can choose to edit the source or remove it from the list 
 <br>
 ![image](https://github.com/user-attachments/assets/d7fde1b0-4298-4d80-86b7-cd1bca9ac58b)
 <br>
-If you edit the source, you can choose to update your note and provide a new description to the source's note
+If the user edits the source, they can choose to update their note and provide a new description to the source's note
 <br>
 ![image](https://github.com/user-attachments/assets/79f6c84e-93fd-4269-a44e-143ab3602645)
 ![image](https://github.com/user-attachments/assets/ca179c43-ba91-4369-b8da-d75647c4e1d0)
 <br>
-It also gives an you an opportunity to update your progress. If you choose to do so, you can input a new percentage between 0 and 100 if representing the percent of the article or book completed
+It also gives an an opportunity to update progress. If the user chooses to do so, they can input a new percentage between 0 and 100 if representing the percent of the article or book completed
 <br>
 ![image](https://github.com/user-attachments/assets/6350190c-b687-4c35-8909-3f066019c298)
 ![image](https://github.com/user-attachments/assets/9529595d-5610-4698-974c-465f5ea2b1a9)
 ***
 
 ## Set or Edit a Goal
-Upon selecting the Set a Goal option, the user has the option to add a new goal, edit an existing goal, or change your overall amount of goals
+Upon selecting the Set a Goal option, the user has the option to add a new goal, edit an existing goal, or change the overall amount of goals
 <br>
 ![image](https://github.com/user-attachments/assets/29e0955c-de3e-4713-93f7-49ad85cc1273)
 <br>
@@ -90,7 +90,7 @@ If the user chooses to edit the goal date, the user is prompted to re-enter the 
 ![image](https://github.com/user-attachments/assets/12ef98fe-42ae-4da4-8fc5-d201e90126a4)
 <br>
 ***
-In the program, the overall number of sources of information read can be compared to an overall goal. The default overall goal is 100 sources. You can change this value by selecting the third option in the edit a goal method. The program will not change your goal is 0 is inputted, and will reprompt the user if a negative number is put in. 
+In the program, the overall number of sources of information read can be compared to an overall goal. The default overall goal is 100 sources. The user can change this value by selecting the third option in the edit a goal method. The program will not change if the goal is 0 is inputted, and will reprompt the user if a negative number is put in. 
 <br>
 ![image](https://github.com/user-attachments/assets/d2013584-37b4-49e1-b892-ff72d2e082d4)
 ***
@@ -112,14 +112,14 @@ If view all goals is selected, a table summarizing all goals, their completion s
 ![image](https://github.com/user-attachments/assets/4aabbd14-2f5c-4c3b-b833-96cd64934b74)
 <br>
 ***
-If view goal progress is selected, the program reminds you of how many of your learning goals you have reached, and prints out incomplete ones with the earliest due dates to remind you that you can complete them. 
+If view goal progress is selected, the program reminds the user of how many of learning goals they have reached, and prints out incomplete ones with the earliest due dates to remind them to complete them. 
 <br>
 ![image](https://github.com/user-attachments/assets/277815f0-c540-4113-aa46-78b09626627d)
 ***
 
 
 ## Exit or Reload
-Upon the completion of each option, the program will return you to the original home page with options
+Upon the completion of each option, the program will return them to the original home page with the four main options. 
 
 
 
