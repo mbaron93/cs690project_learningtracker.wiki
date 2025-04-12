@@ -59,7 +59,34 @@ It also gives an you an opportunity to update your progress. If you choose to do
 ***
 
 ## Set a Goal
-This is currently not implemented in V1.0.0 and just demonstrates goal pages. Adding goals will be part of V2.0.0's functionality. 
+Upon selecting the Set a Goal option, the user has the option to add a new goal or edit an existing goal. 
+***
+![image](https://github.com/user-attachments/assets/98fded7d-78f6-49c3-8f2c-545fd1833ce3)
+***
+When new goal is selected, the user is first prompted to type in text that represents their goal
+***
+![image](https://github.com/user-attachments/assets/862b8a76-49ee-4b44-af26-b92dfc38ebea)
+***
+The user is then prompted to type in the month and date of the goal. This assumes that it is the nearest instance of this month and date in the future
+***
+![image](https://github.com/user-attachments/assets/5c5d63bd-7bb0-41ad-9013-decc81d3eacb)
+***
+The user is returned to the home page after creating their goal. If they would like to edit an existing goal, they can select edit existing goal from the same Set a Goal Menu
+***
+![image](https://github.com/user-attachments/assets/d2193cd4-9b7b-4e55-acb2-28b52209f9dd)
+***
+The list of goals is printed out the user can select from
+***
+![image](https://github.com/user-attachments/assets/ab5eb9d0-e226-429b-9ec3-4771ddd7a63d)
+***
+The user is prompted to mark completed, change goal date or exit without making any changes. If they select mark completed, the goal is marked as complete and the user is returned to the home screen. 
+***
+![image](https://github.com/user-attachments/assets/e8006b24-b217-45de-986e-37f43ef0e89d)
+***
+If the user chooses to edit the goal date, the user is prompted to re-enter the date by which they would like to complete this. Again, it saves teh next instance of this date. It returns the user to the home screen. 
+***
+![image](https://github.com/user-attachments/assets/12ef98fe-42ae-4da4-8fc5-d201e90126a4)
+***
 
 ## View Learning Data
 When learning data is selected, a summary of information read, an overall sources to read goal, and a percentage of learning goals hit is demonstrated. The option to receive three more reports about 1.) All Sources Completed, 2.) All goals selected and 3.) Goal Progress is given. 
