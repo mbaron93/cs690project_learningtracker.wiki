@@ -28,17 +28,18 @@ The repository is protected so that only pieces that pass all unit tests can be 
 # Extension Guidelines 
 In order to add a feature to your branch, follow the following guidelines
 * Identify a functional requirement that contributes to the business requirement. See [issues](https://github.com/mbaron93/cs690project_learningtracker/issues) for examples and requirements that have been completed. 
-* Identify changes in existing domains OR additional domains required to handle. Add or edit folder in domain folder. 
+* Identify changes in existing domains OR additional domains required to handle. Add or edit file in the Domain folder.  
 * Identify if an additional collection feature is required. If collection change involves the **Source** class, add features to **DataManager**. If the collection or analysis involves the **Goal** Class, add changes to **GoalManager**. Create a new collection managing class if it involves a new domain. 
-* Identify UI portion that requires change and edit appropriate of four classes to access collection analysis OR create a new UI subclass and add it to the options
+* Identify UI portion that requires change and edit appropriate of four classes to access collection analysis OR create a new UI subclass and add it to the options in the UI folder. 
 * Add additional tests to **GoalManagerTest** or **DataManagerTest**, respectively, to test new Domain features OR add an entirely new test file with unit tests for each function of a new domain collection model. 
 * Document changes in Domain Model and User Interface in wiki. 
+***
 
 # Creating a Release
 * Call **dotnet publish** inside the .\SecondBrain folder
 * Call **zip -r SecondBrain.zip** to create the executables. 
 * Create a new release with a number indicating progress
-
+***
 
 # Suggestions for v3.0.0
 * Create menu item class to modularize UI options
