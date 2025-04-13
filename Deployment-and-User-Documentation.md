@@ -2,7 +2,7 @@
 This document is for running and maintaining the application. 
 
 ## Download the Executable
-* Go to the [latest release](https://github.com/mbaron93/cs690project_learningtracker/releases/tag/v1.0.0)
+* Go to the [latest release](https://github.com/mbaron93/cs690project_learningtracker/releases/tag/v2.0.0)
 * Download the zip file SecondBrain.zip
 * Unzip it in your local using Windows PowerShell
 
