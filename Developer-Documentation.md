@@ -46,3 +46,4 @@ In order to add a feature to your branch, follow the following guidelines
 * Add additional data analysis features to show goal progress
 * Create genres/book classifications in sources to allow analysis of reading trends. 
 * Add a collection of time stamps to the source beyond start date that allow to track progress of individual reading sources. 
+* Implement inheritance and polymorphism with Source types to give greater specificity of information
