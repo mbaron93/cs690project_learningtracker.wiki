@@ -7,7 +7,7 @@ The codebase is split into **SecondBrain** and **SecondBrain.Test**
   * The Program File, which initiates the User Interface
   * The UI Folder, which holds an initial UI class and four that represents the different menu options
   * The Domain Folder, which features the base Source and Goal classes, as well as the GoalManager and DataManager classes which handle their collections. 
-  * Data, which holds the two CSV Files representing Goal Data and Source Data 
+  * The Data folder, which holds the two CSV Files representing Goal Data and Source Data and the FileAccess class that loads and edits them. 
 * SecondBrain.Test features unit tests for FileAccess, GoalManager, DataManager and UI, handling the business logic and file access functions of the program. 
 
 ***
