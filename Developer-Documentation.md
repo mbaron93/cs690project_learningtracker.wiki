@@ -11,3 +11,9 @@ The codebase is split into **SecondBrain** and **SecondBrain.Test**
 * SecondBrain.Test features unit tests for FileAccess, GoalManager, DataManager and UI, handling the business logic and file access functions of the program. 
 
 ***
+
+# Code Access
+***
+* Visit [deployment documentation](https://github.com/mbaron93/cs690project_learningtracker/wiki/Deployment-and-User-Documentation) to find the latest release and make sure .NET specs are up to snuff. 
+* Access .\SecondBrain\SecondBrain to access the program files. Use **dotnet run** to verify the program works as expected. 
+* Access.\SecondBrain.Test and use **dotnet test** to verify all 18 test cases pass. 
