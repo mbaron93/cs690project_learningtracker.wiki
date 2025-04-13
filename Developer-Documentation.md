@@ -1,6 +1,6 @@
 This is for those who want to continue developing on top of the SecondBrain program! The Second Brain program allows a user to keep track of learning sources and learning goals, allowing them to review their history and progress!
 
-#Code Summary
+# Code Summary
 ***
 The codebase is split into **SecondBrain** and **SecondBrain.Test**
 * SecondBrain holds the following sections
