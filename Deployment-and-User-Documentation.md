@@ -7,7 +7,7 @@ This document is for running and maintaining the application.
 * Unzip it in your local using Windows PowerShell
 
 ## Run the application
-* Install [.NET Runtime v9.0](https://dotnet.microsoft.com/en-us/download)
+* Install [.NET Runtime v8.0](https://dotnet.microsoft.com/en-us/download)
 * Go inside the directory in which it has been unzipped
 * Run "dotnet SecondBrain.dll" in your terminal
 
