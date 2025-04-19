@@ -9,7 +9,8 @@ This document is for running and maintaining the application.
 ## Run the application
 * Install [.NET Runtime v8.0](https://dotnet.microsoft.com/en-us/download)
 * Go inside the directory in which it has been unzipped
-* Run "dotnet SecondBrain.dll" in your terminal
+* Enter the program files by using cd .\SecondBrain\SecondBrain
+* Run "dotnet run" in your terminal to being the program. 
 
 ***
 
