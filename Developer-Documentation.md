@@ -5,17 +5,17 @@ This is for those who want to continue developing on top of the SecondBrain prog
 The codebase is split into **SecondBrain** and **SecondBrain.Test**
 * SecondBrain holds the following sections
   * The Program File, which initiates the User Interface
-  * The UI Folder, which holds an initial UI class and four that represents the different menu options
+  * The UI Folder, which holds an initial UI class and four classes that manage the different menu options
   * The Domain Folder, which features the base Source and Goal classes, as well as the GoalManager and DataManager classes which handle their collections. 
   * The Data folder, which holds the two CSV Files representing Goal Data and Source Data and the FileAccess class that loads and edits them. 
-* SecondBrain.Test features unit tests for FileAccess, GoalManager, DataManager and UI, handling the business logic and file access functions of the program. 
+* SecondBrain.Test features unit tests for FileAccess, GoalManager, DataManager, and UI, handling the business logic and file access functions of the program. 
 
 ***
 
 # Code Access
 * Visit [deployment documentation](https://github.com/mbaron93/cs690project_learningtracker/wiki/Deployment-and-User-Documentation) to find the latest release and make sure .NET specs are up to snuff. 
 * Access .\SecondBrain\SecondBrain to access the program files. Use **dotnet run** to verify the program works as expected. 
-* Access.\SecondBrain.Test and use **dotnet test** to verify all 18 test cases pass. 
+* Access.\SecondBrain.Test and use **dotnet test** to verify all 18 test cases pass. Branches must pass all tests to be merged into the original upon a pull request. 
 ***
 
 # Editing Code and Creating a Branch
@@ -23,7 +23,7 @@ The repository is protected so that only pieces that pass all unit tests can be 
 * Create a branch
 * Test locally with unit testing
 * Commit and push changes to the branch
-* Create a pull request - will test against unit tests before merge option appears
+* Create a pull request - This will test against unit tests before the merge option appears. 
 
 # Extension Guidelines 
 In order to add a feature to your branch, follow the following guidelines
@@ -43,8 +43,8 @@ In order to add a feature to your branch, follow the following guidelines
 
 # Suggestions for v3.0.0
 * Create menu item class to modularize UI options
-* Upload menu options from file system to modularize
-* Add additional data analysis features to show goal progress
+* Upload menu options from persistent file to modularize
+* Add additional data analysis features to show goal progress. A strong one would be adding a type to goals and showing different progress on types of goals. 
 * Create genres/book classifications in sources to allow analysis of reading trends. 
-* Add a collection of time stamps to the source beyond start date that allow to track progress of individual reading sources. 
+* Add a collection of time stamps to the source beyond the start date that allow to track progress of individual reading sources as one reads each section or chapter. 
 * Implement inheritance and polymorphism with Source types to give greater specificity of information
