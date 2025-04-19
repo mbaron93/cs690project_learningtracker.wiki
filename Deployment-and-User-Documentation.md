@@ -3,7 +3,7 @@ This document is for running and maintaining the application.
 
 ## Download the Executable
 * Go to the [latest release](https://github.com/mbaron93/cs690project_learningtracker/releases/tag/v2.0.0)
-* Download the zip file SecondBrain.zip
+* Download the zip file SourceCode.zip
 * Unzip it in your local using Windows PowerShell
 
 ## Run the application
@@ -11,6 +11,8 @@ This document is for running and maintaining the application.
 * Go inside the directory in which it has been unzipped
 * Enter the program files by using cd .\SecondBrain\SecondBrain
 * Run "dotnet run" in your terminal to being the program. 
+
+**Note** - v2.1.0 for the final implementation is a new published release without the source code. This will provide the opportunity for the user to download an essential ZipFile with the application only in addition to the source code of the release. 
 
 ***
 
